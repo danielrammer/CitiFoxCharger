@@ -1,3 +1,24 @@
+# Tablet vertical spacing — 1.13.1 (6 December 2026)
+
+Reproduced a 7px vertical overflow at 768×1024 and 640×1024 with the overview's
+status and Shelly controls visible. Reduced tablet header/main padding and card
+spacing, providing 24px of additional headroom in these portrait layouts and
+20px in compact landscape layouts. Shorter portrait windows also tighten existing
+gaps; button sizes, text sizes and visible content remain unchanged. No overflow
+clipping or page scaling is used; phones and long settings pages retain scrolling.
+
+Validated 440 simulated Chromium combinations across eleven viewport sizes,
+English/German, light/dark themes, local/public roles and idle, charging, waiting,
+fault and phase-switching states. Every tested tablet viewport fits without
+vertical or horizontal overflow: 800×1280, 800×1200, 800×1100, 768×1024, 640×1024,
+720×960, 1280×800, 1280×720, 1280×700 and 1024×768. The reproduced 1024px-high
+layouts end at 1007px; the short 720×960 layout ends at 943px. The 360px phone
+keeps normal vertical scrolling and has no horizontal overflow. All three existing
+Node display, download and public-role checks and the whitespace check passed.
+Browser checks used simulated adapters only; no production output was switched.
+
+## Previous validation
+
 # Shelly fan and light — 1.13.0 (20 November 2026)
 
 Linux regression validation: **544 tests, 26 explicit platform skips, zero
