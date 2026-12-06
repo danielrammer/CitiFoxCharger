@@ -1,6 +1,6 @@
 """Local EV charging dashboard. No external Python packages required."""
-__version__ = "1.13.0"
-__release_date__ = "2026-11-20"
+__version__ = "1.13.1"
+__release_date__ = "2026-12-06"
 
 
 def release_info(directory=None):
