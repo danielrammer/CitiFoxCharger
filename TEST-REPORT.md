@@ -1,3 +1,20 @@
+# Automatic-status row headroom — 1.13.2 (6 December 2026)
+
+Extended the spacing fix to include the automatic-window status row. Its longer
+German failure message could still add a few pixels of overflow at 640×1024.
+Tightened existing gaps around the summary, hints and status blocks; retained
+font sizes, touch control dimensions and all messages. Short portrait windows
+use denser spacing only at the existing tablet breakpoints.
+
+All **616 simulated Chromium combinations** passed: eleven viewport sizes,
+English/German, light/dark, local/public roles and seven states, including short
+and long automatic-window messages. All ten tested tablet sizes fit vertically
+and horizontally, including 640×1024 and 720×960; the phone remains scrollable.
+The three existing Node regression checks and whitespace validation passed.
+No production switching was used for testing.
+
+## Previous validation
+
 # Tablet vertical spacing — 1.13.1 (6 December 2026)
 
 Reproduced a 7px vertical overflow at 768×1024 and 640×1024 with the overview's
